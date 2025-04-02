@@ -1,5 +1,3 @@
-# SimpleCam Wiki
-
 > [!Note]
 > `/cm` 또는 `/camera` 명령어로 동작합니다.
 
